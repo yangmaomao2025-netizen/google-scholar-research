@@ -1,0 +1,71 @@
+{
+  "id": "google-scholar-research",
+  "name": "Google Scholar Research Assistant",
+  "version": "1.0.0",
+  "description": "Free academic search engine for scholarly literature with citation tracking, author profiles, and journal metrics",
+  "entryPoint": "index.ts",
+  "permissions": ["web"],
+  "keywords": [
+    "google-scholar",
+    "scholar",
+    "academic-search",
+    "citations",
+    "author-profiles",
+    "journal-metrics",
+    "research",
+    "free",
+    "scholarly"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "homepage": "https://github.com/openclaw/skills/tree/main/skills/google-scholar-research",
+  "bugs": "https://github.com/openclaw/skills/issues",
+  "engines": {
+    "openclaw": ">=2026.0.0"
+  },
+  "clawdbot": {
+    "emoji": "🔍",
+    "requires": {
+      "bins": [],
+      "env": [],
+      "os": ["linux", "darwin", "win32"],
+      "apiKeys": []
+    },
+    "install": []
+  },
+  "categories": [
+    "research",
+    "academic",
+    "free"
+  ],
+  "examples": [
+    {
+      "description": "Search for academic papers",
+      "command": "Search Google Scholar: machine learning medicine"
+    },
+    {
+      "description": "Track citations",
+      "command": "Find highly cited papers in neural networks"
+    },
+    {
+      "description": "Author profile",
+      "command": "Show author profile for: Dr. Jane Smith"
+    },
+    {
+      "description": "Journal metrics",
+      "command": "Show metrics for Nature journal"
+    },
+    {
+      "description": "Related papers",
+      "command": "Find related papers to: [paper title]"
+    },
+    {
+      "description": "Export to RIS",
+      "command": "Export 20 results to RIS format"
+    },
+    {
+      "description": "Citation alert",
+      "command": "Create citation alert for: COVID-19 vaccine"
+    }
+  ]
+}
